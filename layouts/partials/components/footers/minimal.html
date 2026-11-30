@@ -26,5 +26,16 @@
 </p>
 {{ end }}
 
-{{/* Display copyright license. */}}
-{{ partial "site_footer_license" . }}
+<div class="universal-wrapper">
+  <hr class="footer-rule">
+  <div class="row footer-logos">
+    <a class="footer-lab-logo" href="{{ site.Home.RelPermalink }}">
+      {{ partial "components/lab-logo.html" . }}
+    </a>
+    <div class="footer-logo-divider"></div>
+    <a href="https://robotics.utoronto.ca" target="_blank"><img src="{{ "images/ri-logo.png" | relURL }}" alt="University of Toronto Robotics Institute"></a>
+    <div class="footer-logo-divider"></div>
+    <a href="https://utoronto.ca" target="_blank"><img src="{{ "images/uot-logo.png" | relURL }}" alt="University of Toronto"></a>
+  </div>
+  {{ partial "site_footer_license" . }}
+</div>

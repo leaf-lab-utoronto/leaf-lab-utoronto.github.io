@@ -145,10 +145,8 @@ nav#navbar-main {
   font-size: 16px;
   font-weight: 300 !important;
   background-color: $navbar-bg;
-  min-height: 56px;
-  height: 56px;
+  height: 68px;
   align-items: center;
-  opacity: 0.98;
 
   // Ensure nav-links are not bold (since they're big already).
   a.nav-link {
@@ -175,7 +173,7 @@ nav#navbar-main {
   .navbar-brand {
     display: flex;
     align-items: center;
-    min-height: 56px;
+    min-height: 44px;
     padding-top: 0;
     padding-bottom: 0;
     font-size: 1rem;
@@ -183,9 +181,10 @@ nav#navbar-main {
   }
 
   .navbar-brand img {
-    filter: brightness(0) saturate(100%) invert(17%) sepia(33%) saturate(1645%) hue-rotate(182deg) brightness(91%) contrast(91%);
-    max-height: 34px;
-    width: auto;
+    display: block;
+    width: clamp(164px, 50vw, 212px);
+    height: auto;
+    max-height: none;
   }
 
   // Spacing for items
@@ -257,6 +256,7 @@ nav#navbar-main a.nav-link.active { font-weight: 400 !important; }
   }
 
   nav#navbar-main .navbar-collapse {
+    top: 100%;
     background-color: #fff;
   }
 
@@ -902,12 +902,18 @@ hr {
   width: auto;
 }
 
+.footer-logos .footer-lab-logo img {
+  display: block;
+  width: clamp(188px, 50vw, 220px);
+  height: auto;
+}
+
 .footer-logo-divider {
   border-left: 1px solid #1E3765;
   height: 28px;
 }
 
-.footer-copyright {
+.site-footer .copyright-license-text {
   margin-top: 0.8rem;
   margin-bottom: 0;
 }
@@ -937,3 +943,16 @@ hr {
 
 // Paper awards and spotlights shown under the venue line in publication lists.
 .pub-award { color: #DC4633; }
+
+@media (max-width: 575.98px) {
+  .footer-logos {
+    display: grid;
+    grid-template-columns: auto auto;
+    row-gap: 0.8rem;
+  }
+
+  .footer-lab-logo {
+    grid-column: span 2;
+    justify-self: center;
+  }
+}

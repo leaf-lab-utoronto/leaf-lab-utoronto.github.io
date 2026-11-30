@@ -1,0 +1,7 @@
+{{ $svg := resources.Get "media/logo.svg" }}
+{{ $png := resources.Get "media/logo.png" }}
+<picture>
+  <source type="image/svg+xml" srcset="{{ $svg.RelPermalink }}">
+  <img src="{{ $png.RelPermalink }}" width="{{ $png.Width }}" height="{{ $png.Height }}"
+       alt="The Learning, Embodied Autonomy, and Forecasting Lab homepage">
+</picture>

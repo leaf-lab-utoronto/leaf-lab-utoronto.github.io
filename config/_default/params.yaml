@@ -49,17 +49,7 @@ power_ups:
 footer:
   block: minimal
   copyright:
-    notice: '
-    <div class="universal-wrapper">
-    <hr class="footer-rule"></hr>
-    <div class="row footer-logos">
-      <a href="#"><img src="/images/logo.png" alt="LEAF Lab logo"></a>
-      <div class="footer-logo-divider"></div>
-      <a href="https://robotics.utoronto.ca" target="_blank"><img src="/images/ri-logo.png" alt="U of T Robotics Institute Logo"></a>
-      <div class="footer-logo-divider"></div>
-      <a href="https://utoronto.ca" target="_blank"><img src="/images/uot-logo.png" alt="U of T Logo"></a>
-    </div>
-    <p class="footer-copyright">© {year} Nick Rhinehart.</p></div>'
+    notice: '© {year} Nick Rhinehart.'
     license:
       enable: false
       allow_derivatives: false
