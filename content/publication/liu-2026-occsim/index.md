@@ -1,7 +1,7 @@
 ---
 # Documentation: https://docs.hugoblox.com/managing-content/
 
-title: 'OccSim: Multi-kilometer Simulation with Long-horizon Occupancy World Models'
+title: 'OccSim: Multi-kilometer Driving Simulation with Long-horizon Occupancy World Models'
 authors:
 - Tianran Liu
 - Shengwen Zhao
@@ -9,41 +9,45 @@ authors:
 - Weican Li
 - Nicholas Rhinehart
 tags: ["autonomous driving", "computer vision", "forecasting", "generative models", "machine learning", "robotics"]
-date: '2026-03-30'
-lastmod: 2026-03-30
+date: '2027-04-26'
+acceptance_date: '2026-12-17'
+acceptance_date_source: https://openreview.net/forum?id=3xacAhxAf0
+venue_date: '2027-04-26'
+venue_date_source: https://iclr.cc/Conferences/2027/Dates
+lastmod: 2026-12-17
 publishDate: '2026-03-30'
 url_pdf: https://arxiv.org/pdf/2603.28887
 url_doi: https://doi.org/10.48550/arXiv.2603.28887
 url_project: https://orbis36.github.io/OccSim/
-publication: '*arXiv:2603.28887*'
-publication_short: '**arXiv**'
+publication: '*International Conference on Learning Representations*'
+publication_short: '**ICLR**'
+links:
+- name: OpenReview
+  url: https://openreview.net/forum?id=3xacAhxAf0
 arxiv_date: '2026-03-30T18:13:51Z'
 arxiv_date_source: https://arxiv.org/abs/2603.28887
 publication_types:
-- 'preprint'
+- 'paper-conference'
 
 abstract: >-
-  Data-driven autonomous driving simulation has long been constrained by its heavy
-  reliance on pre-recorded driving logs or spatial priors, such as HD maps. This
-  fundamental dependency severely limits scalability, restricting open-ended generation
-  capabilities to the finite scale of existing collected datasets. To break this
-  bottleneck, we present OccSim, the first occupancy world model-driven 3D simulator.
-  OccSim obviates the requirement for continuous logs or HD maps; conditioned only on a
-  single initial frame and a sequence of future ego-actions, it can stably generate over
-  3,000 continuous frames, enabling the continuous construction of large-scale 3D
-  occupancy maps spanning over 4 kilometers for simulation. This represents an >80x
-  improvement in stable generation length over previous state-of-the-art occupancy world
-  models. OccSim is powered by two modules: W-DiT based static occupancy world model and
-  the Layout Generator. W-DiT handles the ultra-long-horizon generation of static
-  environments by explicitly introducing known rigid transformations in architecture
-  design, while the Layout Generator populates the dynamic foreground with reactive agents
-  based on the synthesized road topology. With these designs, OccSim can synthesize
-  massive, diverse simulation streams. Extensive experiments demonstrate its downstream
-  utility: data collected directly from OccSim can pre-train 4D semantic occupancy
-  forecasting models to achieve up to 67% zero-shot performance on unseen data,
-  outperforming previous asset-based simulator by 11%. When scaling the OccSim dataset to
-  5x the size, the zero-shot performance increases to about 74%, while the improvement
-  over asset-based simulators expands to 22.1%.
+  Data-driven driving simulation relies on pre-recorded logs or spatial priors such as
+  HD maps, so the environments it can produce are capped by the scale of existing
+  annotated datasets. To break this bottleneck, we present OccSim, the first 3D
+  occupancy world model driven simulator that requires neither HD maps nor log-derived
+  layouts. OccSim obviates the requirement for long continuous logs or HD maps; it is
+  conditioned only on a single initial frame and a sequence of future ego-actions. It
+  can stably generate over 3000 continuous frames, an 80x improvement in stable
+  generation length over previous SoTA occupancy world models, and fuses them into maps
+  spanning over 9 kilometers. Further qualitative stress tests show that it can roll out
+  beyond 110K frames. OccSim couples W-DiT, a static occupancy world model that builds
+  rigid transformations into its architecture for ultra-long-horizon rollout, with a
+  Layout Generator that populates the synthesized topology with reactive agents. With
+  these designs, OccSim can synthesize massive, diverse simulation streams. Extensive
+  experiments demonstrate its downstream utility: data collected directly from OccSim
+  can pre-train 4D semantic occupancy forecasting models to achieve up to 67% zero-shot
+  performance on unseen data, outperforming previous asset-based simulator by 11%. When
+  the collected data is scaled up to 5x its original size, zero-shot performance
+  increases to 74%.
 categories: []
 subtitle: ''
 summary: ''

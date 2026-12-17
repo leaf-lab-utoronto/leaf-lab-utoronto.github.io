@@ -71,6 +71,7 @@ strong {
   a { text-decoration-line: none; }
   a:hover { text-decoration-line: underline; }
   h1, h2 { margin-top: 1.5em; }
+  .news-paper-list > li + li { margin-top: 0.75rem; }
 }
 
 // ------------------------------------------------------------

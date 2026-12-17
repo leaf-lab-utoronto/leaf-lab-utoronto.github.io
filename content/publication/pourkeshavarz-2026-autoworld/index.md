@@ -1,46 +1,51 @@
 ---
 # Documentation: https://docs.hugoblox.com/managing-content/
 
-title: 'AutoWorld: Scaling Multi-Agent Traffic Simulation with Self-Supervised World Models'
+title: 'AutoWorld: Learning Multi-Agent Traffic Simulation with Self-Supervised World Models'
 authors:
 - Mozhgan Pourkeshavarz
 - Tianran Liu
 - Nicholas Rhinehart
 tags: ["autonomous driving", "computer vision", "forecasting", "machine learning", "robotics", "generative models"]
-date: '2026-03-30'
-lastmod: 2026-03-30
+date: '2027-04-26'
+acceptance_date: '2026-12-17'
+acceptance_date_source: https://openreview.net/forum?id=yUy3ObMwyf
+venue_date: '2027-04-26'
+venue_date_source: https://iclr.cc/Conferences/2027/Dates
+lastmod: 2026-12-17
 publishDate: '2026-03-30'
 url_pdf: https://arxiv.org/pdf/2603.28963
 url_doi: https://doi.org/10.48550/arXiv.2603.28963
 url_project: https://mpourkeshavarz.github.io/AutoWorld/
-publication: '*arXiv:2603.28963*'
-publication_short: '**arXiv**'
+publication: '*International Conference on Learning Representations*'
+publication_short: '**ICLR**'
+links:
+- name: OpenReview
+  url: https://openreview.net/forum?id=yUy3ObMwyf
 arxiv_date: '2026-03-30T20:10:21Z'
 arxiv_date_source: https://arxiv.org/abs/2603.28963
 publication_types:
-- 'preprint'
+- 'paper-conference'
 
 abstract: >-
-  Multi-agent traffic simulation is central to developing and testing autonomous driving
-  systems. Recent data-driven simulators have achieved promising results, but rely heavily
-  on supervised learning from labeled trajectories or semantic annotations, making it
-  costly to scale their performance. Meanwhile, large amounts of unlabeled sensor data can
-  be collected at scale but remain largely unused by existing traffic simulation
-  frameworks. This raises a key question: How can a method harness unlabeled data to
-  improve traffic simulation performance? In this work, we propose AutoWorld, a traffic
-  simulation framework that employs a world model learned from unlabeled occupancy
-  representations of LiDAR data. Given world model samples, AutoWorld constructs a
-  coarse-to-fine predictive scene context as input to a multi-agent motion generation
-  model. To promote sample diversity, AutoWorld uses a cascaded Determinantal Point
-  Process framework to guide the sampling processes of both the world model and the motion
-  model. Furthermore, we designed a motion-aware latent supervision objective that
-  enhances AutoWorld's representation of scene dynamics. Experiments on the WOSAC
-  benchmark show that AutoWorld ranks first on the leaderboard according to the primary
-  Realism Meta Metric (RMM). We further show that simulation performance consistently
-  improves with the inclusion of unlabeled LiDAR data, and study the efficacy of each
-  component with ablations. Our method paves the way for scaling traffic simulation
-  realism without additional labeling. Our project page contains additional visualizations
-  and released code.
+  Simulation with realistic traffic agents is essential for validating autonomous
+  driving systems. Existing data-driven simulators learn agent behavior from
+  higher-level abstractions such as 3D bounding boxes and polylines, inferred by
+  upstream perception pipelines. These lossy abstractions discard sensory context that
+  directly shapes agent behavior, limiting the distributional realism that simulation
+  aims to reproduce. To address this limitation, we propose AutoWorld, a traffic
+  simulation framework that grounds agent behavior in raw sensor observations through a
+  self-supervised world model trained on LiDAR occupancy data. Given world model
+  samples, AutoWorld constructs a coarse-to-fine predictive scene context as input to a
+  multi-agent motion generation model. Furthermore, we designed a motion-aware latent
+  supervision objective that enriches AutoWorld's latent representation of scene
+  dynamics. To promote sample diversity, AutoWorld uses a cascaded Determinantal Point
+  Process framework to guide the sampling processes of both the world model and the
+  motion model. Experiments on nuPlan and Waymo demonstrate that AutoWorld improves
+  generation realism, with larger gains in partially observed scenarios where trajectory
+  abstractions are most limited. AutoWorld also generates physically plausible behavior
+  under planner-controlled ego behavior and supports controllable, diverse
+  safety-critical scenario generation.
 categories: []
 subtitle: ''
 summary: ''
